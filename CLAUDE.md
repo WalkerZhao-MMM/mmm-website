@@ -106,7 +106,7 @@ Mind & Metric Media builds and runs paid media systems for businesses that are d
 CTA button (gold, dark): "SEE WHAT WE DO →" — links to services.html
 
 Proof block (3 dark stat cards stacked on right):
-Card 01: "Google Honours Agency SuperStar Award, 2025"
+Card 01: "Winner, Google Honours Agency SuperStar Award"
 Card 02: "10+ years across SEM and programmatic — WPP, AA New Zealand, Coca-Cola, Nestlé and Carlsberg"
 Card 03: "Auckland-based. Working remotely across New Zealand."
 
@@ -151,7 +151,7 @@ The only question that matters: why should your media budget be held to a lower 
 Full-width signal panel. Large Platypi text on left. Teal outline button on right.
 
 Large headline:
-"Mind & Metric Media is not data-driven. Not Auckland's best. Not full-service. Not a strategic partner."
+"Mind & Metric Media is not: Auckland's best. Full-service. A strategic partner." (struck through; "data-driven" removed Nov 2026 because the owner is data-driven)
 
 Body text:
 Every agency says those things. They have stopped meaning anything.
@@ -238,8 +238,8 @@ Dark panel. Label: "CREDENTIALS"
 Two credential rows (em dash, each on its own line — the Google Agency Excellence
 and IAB Best Performance Campaign awards belong to Walker's previous agency (WPP)
 and must not appear on this site):
-— Winner — Google Honours Agency SuperStar Award, Q2 2025
-— Finalist — IAB New Zealand Digital Advertising Awards, Emerging Talent, 2023
+— Winner — Google Honours Agency SuperStar Award
+— Finalist — IAB New Zealand Digital Advertising Awards, Emerging Talent
 
 ### Award Photos Section
 Label: "04 — RECOGNITION"
@@ -330,3 +330,18 @@ Every English page has a 1:1 Japanese mirror under /ja/ with the same filename (
 ## Korean site (/ko/)
 
 Same rules as the Japanese site: a 1:1 mirror under /ko/ with the same filenames, hreflang en/ja/ko/x-default on every page, and a KR item in the globe language menu. Korean style is young, local and business casual (owner directive, Nov 2026): site pages use 해요체 (Toss-style), Two Cents articles use 한다체 with short sentences; do not write 귀사 (use 여러분 or name the thing directly); header nav stays in English; keep word-break: keep-all; use practitioner terms (검색광고, 매체 리포트 기준 CPA, 실질 CPA, 브랜드 키워드, 확장검색, 실적 최대화(P-MAX), 어트리뷰션, 게재 위치, 증분 효과(인크리멘탈리티) 측정, 소재). Only the privacy page stays formal (합니다체). Privacy page title is 개인정보처리방침. Meetings are in English and the contact page says so.
+
+## Positioning rules (owner directives, Nov 2026)
+
+- Never show years next to awards or award photos (Google Honours, IAB). Dated awards look stale over time.
+- Positioning line: "Not Auckland's best. Not full-service." MMM are paid media specialists (planning, buying, measuring) and proud of the narrow focus. Do not use the trade term "media activation" in client-facing copy.
+- Built in New Zealand, working with advertisers in any market. Never name overseas clients or employers; that work is white-label.
+- Say "a small team of senior specialists". Do not name team members other than Walker for now.
+- Do not add PDOOH, case studies or a For Agencies page to the site. Those stay in the pitch decks (employer sensitivity).
+- Client contact email on the site is enquiries@mindandmetricmedia.co.nz.
+- English home page order: Hero, The Question, The Problem, The False Fix, The Standard, How We Work, Start Here. Japanese and Korean pages sync after the English version is approved.
+- The 30-minute call is a free intro call, not a diagnosis. The audit is the diagnosis and ends in a written brief. Primary CTA label: "BOOK A FREE INTRO CALL". Home page rhythm: keep each block a different shape (struck-through claims, platform over-claim chart (claims add up to more than actual orders) plus three problem tiles, chimp image, stat block, 2x2 how-we-work tiles, You + Us + The market formula, one-line CTA). Do not reuse the services page visuals (claimed vs incremental bar, switch-off curve) on the home page. Keep the home page around 500 words; detail belongs on services and contact. Japanese CTA: 無料相談を予約する. Korean CTA: 무료 상담 예약하기. 広告診断 / 광고 진단 refers only to the audit, never to the call.
+- Footer carries the tagline "Built in New Zealand. Working in any market." on every page.
+- Type scale and side padding are site-wide (main-level rules in styles.css). Do not add one-off heading sizes or section paddings.
+- Vertical spacing inside a block: 12px (mt-sm) between related lines, 24px (mt-md) between separate elements and list items, 40px above a subhead on long-form pages (articles, privacy). Grid gutters and gaps between blocks are 16px. The home hero keeps its own larger spacing. Light sections and dark panels both use 40px padding. Spacing utilities (mt-sm, mt-md, mt-lg) always override component margins.
+- Text styles: body text is one style everywhere (Space Grotesk 1.05rem, weight 400, line height 1.6; ink at 75% on light, signal at 75% on dark), including card text, bullet lists, page-hero subtitles and chart notes. Small text has two styles only: uppercase labels at 0.72rem (or the 0.75rem eyebrow) and captions at 0.85rem. No inline font sizes in HTML.

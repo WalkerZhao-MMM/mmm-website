@@ -734,7 +734,7 @@ a:hover { color: var(--teal); }
 /* ---- Dark panel (generic) ----------------------------------------- */
 .mmm-panel-dark {
   margin: 16px;
-  padding: 48px 40px;
+  padding: 40px 40px;
   background-color: var(--panel-dark);
   border: 1px solid var(--gold-ghost);
   border-radius: var(--radius-md);
@@ -1692,3 +1692,329 @@ html[lang="ko"] :is(.mmm-nav-link, .mmm-mobile-nav-link, .mmm-footer-nav-link,
   .mmm-button, .mmm-button-outline, .mmm-chapter .label, .stat-label,
   .mmm-switchoff-caption, .mmm-finding-meta, .mmm-article-meta, .mmm-reveal-cue) { letter-spacing: 0.04em; }
 html[lang="ko"] .stat-label, html[lang="ko"] .mmm-switchoff-caption { line-height: 1.6; }
+
+/* ---- One type scale and one inner padding across every page ---------- */
+/* Section titles share one size. Article subheads and privacy subheads (.spaced) keep theirs. */
+main :is(.mmm-statement, .mmm-h2, .mmm-h2-sm:not(.spaced), .mmm-card-title, .mmm-switchoff-headline) {
+  font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+  font-weight: 600;
+  line-height: 1.25;
+}
+main .mmm-h2 { margin: 0 0 1.5rem; }
+main .mmm-h2.tight { margin-bottom: 0.5rem; }
+main .mmm-h2-sm:not(.spaced) { margin: 0 0 0.75rem; }
+main .mmm-body-text,
+main .mmm-numbered-item p {
+  font-size: 1.05rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+.mmm-home .mmm-numbered-item p { color: var(--ink-75); }
+.mmm-home .mmm-numbered-item p strong { color: var(--ink); font-weight: 600; }
+.mmm-home .mmm-numbered-list { margin-top: 0; gap: 20px; }
+main .mmm-numbered-list.tight-top { margin-top: 0; gap: 20px; }
+main .mmm-numbered-item p strong { color: var(--ink); font-weight: 600; }
+
+/* Hero: stat cards fill the column so their top and bottom line up with the panel. */
+.mmm-hero-stats { justify-content: stretch; }
+.mmm-hero-stats .mmm-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Same inner left/right padding for every block, so text edges line up on every page. */
+@media (min-width: 769px) {
+  main > :is(section, .mmm-section, .mmm-stat-block, .mmm-panel-dark, .mmm-callout):not(.mmm-hero),
+  main > .mmm-services-grid > *,
+  main > .mmm-switchoff-grid > * {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+}
+
+/* Footer tagline */
+.mmm-footer-tagline {
+  font-family: var(--display);
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--signal-75);
+  text-align: center;
+  margin: 28px 0 10px;
+}
+
+/* ---- Home: struck-through claims, tiles, formula ---------------------- */
+.mmm-strike-list {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: start;
+  gap: 0.25rem 2.5rem;
+}
+.mmm-strike-list li {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+  line-height: 1.3;
+  color: var(--ink-60);
+}
+.mmm-strike-list s {
+  text-decoration-color: var(--gold);
+  text-decoration-thickness: 3px;
+}
+.mmm-kicker {
+  font-family: var(--display);
+  font-style: italic;
+  font-size: 1.15rem;
+  color: var(--ink-75);
+  margin: 0 0 0.75rem;
+}
+.mmm-tile-grid {
+  display: grid;
+  gap: 16px;
+}
+.mmm-tile-grid.three { grid-template-columns: repeat(3, 1fr); }
+.mmm-tile-grid.two { grid-template-columns: repeat(2, 1fr); }
+.mmm-tile {
+  border: 1px solid var(--teal-ghost);
+  border-top: 3px solid var(--teal);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  background: rgba(255, 255, 255, 0.45);
+}
+.mmm-tile .num {
+  display: block;
+  font-family: var(--labels);
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  color: var(--teal);
+  margin-bottom: 0.75rem;
+}
+.mmm-tile h3 {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 1.2rem;
+  line-height: 1.3;
+  color: var(--ink);
+  margin: 0 0 0.5rem;
+}
+.mmm-tile p {
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--ink-75);
+  margin: 0;
+}
+.mmm-formula {
+  display: flex;
+  align-items: stretch;
+  gap: 16px;
+  margin-top: 1.5rem;
+}
+.mmm-formula-item {
+  flex: 1;
+  border: 1px solid var(--gold-ghost);
+  border-radius: var(--radius-md);
+  padding: 20px 22px;
+}
+.mmm-formula-item .eyebrow { color: var(--gold); margin-bottom: 0.5rem; }
+.mmm-formula-item p:not(.eyebrow) {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: 1.15rem;
+  line-height: 1.35;
+  color: var(--signal);
+  margin: 0;
+}
+.mmm-formula-op {
+  align-self: center;
+  font-family: var(--display);
+  font-size: 2rem;
+  color: var(--gold);
+}
+@media (max-width: 900px) {
+  .mmm-tile-grid.three { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+  .mmm-tile-grid.two { grid-template-columns: 1fr; }
+  .mmm-strike-list { grid-template-columns: 1fr; }
+  .mmm-formula { flex-direction: column; gap: 8px; }
+  .mmm-formula-op { font-size: 1.5rem; line-height: 1; }
+}
+
+/* ---- Home: platform claims vs actual orders --------------------------- */
+.mmm-claims-chart {
+  margin: 0 0 24px;
+  padding: 28px 28px 24px;
+  background: var(--midnight);
+  border-radius: var(--radius-md);
+  color: var(--signal);
+}
+.mmm-claims-chart .eyebrow { color: var(--gold); margin-bottom: 1.25rem; }
+.mmm-cc-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  column-gap: 16px;
+  align-items: center;
+  margin-bottom: 18px;
+}
+.mmm-cc-label {
+  grid-column: 1 / -1;
+  font-family: var(--labels);
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  color: var(--signal-75);
+  margin: 0 0 6px;
+}
+.mmm-cc-bar {
+  position: relative;
+  display: flex;
+  width: var(--w);
+  height: 44px;
+  gap: 2px;
+}
+.mmm-cc-seg {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 12px;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  font-family: var(--labels);
+  font-size: 0.85rem;
+  color: var(--midnight);
+}
+.mmm-cc-seg:first-child { border-radius: 6px 0 0 6px; }
+.mmm-cc-seg:last-of-type { border-radius: 0 6px 6px 0; }
+.mmm-cc-seg:only-of-type { border-radius: 6px; }
+.mmm-cc-seg b { font-weight: 600; }
+.mmm-cc-seg.google { background: var(--teal); }
+.mmm-cc-seg.meta { background: #7FDCCF; }
+.mmm-cc-seg.prog { background: #B9EBE3; }
+.mmm-cc-seg.actual { background: var(--signal); font-weight: 700; }
+.mmm-cc-line {
+  position: absolute;
+  top: -6px;
+  bottom: -6px;
+  border-left: 2px dashed var(--gold);
+}
+.mmm-cc-total {
+  font-family: var(--data);
+  font-weight: 700;
+  font-size: 1.6rem;
+  color: var(--signal);
+  margin: 0;
+  min-width: 3.5ch;
+  text-align: right;
+}
+.mmm-cc-note {
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--signal-75);
+  margin-top: 6px;
+  padding-top: 14px;
+  border-top: 1px solid var(--slate-ghost);
+}
+.mmm-cc-note strong { color: var(--gold); font-weight: 600; }
+@media (max-width: 768px) {
+  .mmm-claims-chart { padding: 22px 18px 18px; }
+  .mmm-cc-seg b { display: none; }
+  .mmm-cc-seg { padding: 0 8px; font-size: 0.8rem; }
+  .mmm-cc-total { font-size: 1.3rem; }
+}
+.mmm-cc-legend { display: none; }
+@media (max-width: 768px) {
+  .mmm-cc-legend {
+    display: block;
+    grid-column: 1 / -1;
+    font-family: var(--labels);
+    font-size: 0.75rem;
+    color: var(--signal-75);
+    margin: 8px 0 0;
+  }
+  .mmm-cc-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin: 0 4px 0 10px; vertical-align: -1px; }
+  .mmm-cc-legend i:first-child { margin-left: 0; }
+  .mmm-cc-legend i.google { background: var(--teal); }
+  .mmm-cc-legend i.meta { background: #7FDCCF; }
+  .mmm-cc-legend i.prog { background: #B9EBE3; }
+}
+
+/* ---- Spacing utilities always win over component margins -------------- */
+main .mt-sm { margin-top: 12px; }
+main .mt-md { margin-top: 24px; }
+main .mt-lg { margin-top: 40px; }
+
+/* ---- One body text style: Space Grotesk 1.05rem / 400 / 1.6 ------------ */
+/* Ink at 75% on light, signal at 75% on dark. Titles inside cards use the tile title style. */
+main .mmm-tile p,
+main .mmm-hero-stats .mmm-card p:not(.card-num),
+main .mmm-cc-note,
+main .mmm-bullet-list p,
+main .mmm-flow-step p,
+main .mmm-credential-list p,
+main .mmm-page-hero p:not(.eyebrow):not(.label):not(.mmm-caption):not(.mmm-article-meta):not(.mmm-article-standfirst),
+main .mmm-finding-excerpt {
+  font-size: 1.05rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+main .mmm-hero-stats .mmm-card p:not(.card-num),
+main .mmm-cc-note { color: var(--signal-75); }
+main .mmm-hero-note { max-width: none; }
+main .mmm-formula-item p:not(.eyebrow) {
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+/* ---- Two small text styles: uppercase labels and captions -------------- */
+main :is(.mmm-mini-chart-label, .mmm-award-caption, .mmm-curve-hint, .mmm-switchoff-caption, .mmm-finding-meta, .mmm-article-meta) { font-size: 0.72rem; }
+main :is(.mmm-caption, .mmm-cc-label) { font-size: 0.85rem; line-height: 1.5; }
+/* Chart: platform names move to a legend below 1024px so short segments never clip. */
+@media (max-width: 1024px) {
+  .mmm-cc-seg b { display: none; }
+  .mmm-cc-legend { display: block; grid-column: 1 / -1; font-family: var(--labels); font-size: 0.75rem; color: var(--signal-75); margin: 8px 0 0; }
+  .mmm-cc-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin: 0 4px 0 10px; vertical-align: -1px; }
+  .mmm-cc-legend i:first-child { margin-left: 0; }
+  .mmm-cc-legend i.google { background: var(--teal); }
+  .mmm-cc-legend i.meta { background: #7FDCCF; }
+  .mmm-cc-legend i.prog { background: #B9EBE3; }
+}
+
+/* ---- Spacing system on inner pages: 12px related, 24px separate, 40px before a subhead ---- */
+main .mmm-cta-row { margin-top: 24px; }
+main .mmm-card-title { margin-bottom: 12px; }
+main .mmm-switchoff-headline + * { margin-top: 24px; }
+main .mmm-curve-hint { margin-top: 12px; }
+main .mmm-curve-readout { margin-top: 24px; }
+main .mmm-faq-list { margin-top: 24px; }
+main .mmm-award-grid { margin-top: 24px; }
+main .mmm-credential-list { gap: 12px; }
+main .mmm-bullet-list p { margin-bottom: 12px; }
+main .mmm-article-standfirst,
+main .mmm-article-meta { margin-top: 24px; }
+/* Long-form pages (articles, privacy): subheads 40px above, 12px below; paragraphs 24px apart. */
+main .mmm-article-body p { margin: 0 0 24px; }
+main .mmm-article-body p:last-child { margin-bottom: 0; }
+main .mmm-article-body h2 { margin: 40px 0 12px; }
+main .mmm-h2-sm.spaced { margin: 40px 0 12px; }
+main .mmm-section > .mmm-h2-sm.spaced:first-of-type { margin-top: 0; }
+main .mmm-switchoff-text { gap: 0; padding: 40px; }
+main .mmm-switchoff-chart { padding: 40px; }
+main .mmm-switchoff-text > * { margin-top: 0; }
+main .mmm-switchoff-text > .mmm-switchoff-headline + * { margin-top: 24px; }
+main .mmm-switchoff-text > .mmm-body-text + .mmm-body-text { margin-top: 12px; }
+main .mmm-numbered-list, main .mmm-numbered-list.tight-top, .mmm-home .mmm-numbered-list { gap: 24px; }
+main .mmm-caption { font-weight: 400; }
+@media (max-width: 768px) {
+  main .mmm-switchoff-text, main .mmm-switchoff-chart { padding: 32px 24px; }
+}
+main .mmm-strike-list { margin-top: 12px; }
+main .mmm-callout { gap: 24px; }
+@media (max-width: 768px) {
+  main .mmm-cta-banner { gap: 0; }
+}
