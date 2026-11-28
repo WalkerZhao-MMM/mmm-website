@@ -2,15 +2,30 @@
 
 > Specialist paid media agency from Auckland, New Zealand: planning, buying and measuring paid search (SEM) and programmatic, plus independent paid media audits, for advertisers in New Zealand and other markets. Built on incrementality testing and real measurement — the founding question of every engagement is "what would happen if we didn't spend this money?" Winner of the Google Honours Agency SuperStar Award.
 
-Mind & Metric Media (MMM — as in Marketing Mix Modeling) is a small senior specialist team founded and led by Walker Zhao, former Digital Performance Director at WPP Media Australia & New Zealand, with 10+ years across FMCG and digital marketing including Nestlé, Coca-Cola, Carlsberg, AA New Zealand and WPP. The agency works with a small number of clients at a time, typically businesses spending $5,000 to $100,000+ per month on paid media. Engagements run as audit projects or managed media over six to twelve months, long enough for incrementality tests to read true, with all reporting in plain numbers.
+Mind & Metric Media (MMM — as in Marketing Mix Modeling) is a small senior specialist team founded and led by Walker Zhao, former Digital Performance Director at WPP Media Australia & New Zealand, with 10+ years across FMCG and digital marketing including Nestlé, Coca-Cola, Carlsberg, AA New Zealand and WPP. The agency works with a small number of clients at a time, typically businesses spending $5,000 to $100,000+ per month on paid media. Engagements run as audit projects or managed media over six to twelve months, long enough for incrementality tests to read true, with all reporting in plain numbers. Founded in 2026.
+
+## Positioning
+
+- Paid media specialists, not a full-service agency. Mind & Metric Media plans, buys and measures paid search and programmatic. Brand strategy, creative and websites are left to specialists in those fields, and the team works alongside a client's existing creative or media agency.
+- Not "Auckland's best", not full-service, not a "strategic partner": the agency avoids the claims every agency makes and is judged on what media spend actually returns.
+- Senior people only: the people clients meet are the people who run their accounts.
+- Clients keep ownership of their ad accounts and data. Media and platform fees are passed through at cost, with the agency fee shown separately.
+- Built in New Zealand, working in any market. Each new market starts with research into local search demand, competitors, costs and buying habits.
+
+## Point of view
+
+- Ad platforms mark their own homework. Each platform counts any sale its ads touched, so platform-reported conversions added together usually exceed a business's actual sales. Performance should be judged against actual sales, not platform totals.
+- Part of every paid media budget buys customers a business already had (brand search, retargeting, existing customers).
+- AI-driven campaigns optimise toward what the platform can measure, which is rarely what moves the business. Judgment still decides whether automation helps.
+- The first question of any engagement: what would happen if we didn't spend this money? Incrementality testing (holdouts, switch-off tests, Marketing Mix Modeling) answers it.
 
 ## Pages
 
-- [Home](https://www.mindandmetricmedia.co.nz/): Positioning, philosophy, and why media budgets should be held to investment standards
-- [Services](https://www.mindandmetricmedia.co.nz/services.html): SEM management (Google Ads & Bing) and independent paid media consultation & audits, with common questions answered
-- [About](https://www.mindandmetricmedia.co.nz/about.html): Walker Zhao's background, credentials, and how the work gets proven
+- [Home](https://www.mindandmetricmedia.co.nz/): Positioning, why platform-reported results overstate performance, how the team works, and why media budgets should be held to investment standards
+- [Services](https://www.mindandmetricmedia.co.nz/services.html): SEM management (Google Ads & Bing) and independent paid media consultation & audits, with common questions answered (incrementality testing, what the audit includes, budgets, timelines, how it differs from a full-service agency, working outside New Zealand, why platform conversions exceed actual sales, auditing accounts run by another agency)
+- [About](https://www.mindandmetricmedia.co.nz/about.html): Walker Zhao's background, areas of expertise (paid search, programmatic, measurement and incrementality, independent audits), method, and awards
 - [Two Cents](https://www.mindandmetricmedia.co.nz/two-cents.html): Walker Zhao's notes on paid media measurement, automation, and incrementality, including "The Chimpanzee With a Machine Gun" on AI and judgment in advertising, and "Why I Returned My Ray-Ban Meta Glasses After One Day" on AI agents (Meta Muse, Google's Universal Commerce Protocol) and the shift from intent-based to interest-based advertising
-- [Contact](https://www.mindandmetricmedia.co.nz/contact.html): Request a free 30-minute diagnostic call — no pitch, no obligation
+- [Contact](https://www.mindandmetricmedia.co.nz/contact.html): Book a free 30-minute intro call, no pitch and no obligation, to decide whether an independent audit is worth doing
 
 ## Japanese (日本語)
 
@@ -35,4 +50,4 @@ A full Korean translation of every page is available under /ko/, with the same c
 ## Contact
 
 - Email: enquiries@mindandmetricmedia.co.nz
-- Location: Auckland, New Zealand (working remotely across New Zealand)
+- Location: Auckland, New Zealand. Works with advertisers in New Zealand and other markets.
