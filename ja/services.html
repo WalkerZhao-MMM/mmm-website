@@ -121,7 +121,7 @@
           "name": "どれくらいの予算規模から相談できますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "目安は月間広告費NZ$5,000〜NZ$100,000以上です。それより小さくても、計測の問いに答える価値があれば検討します。"
+            "text": "目安は月間広告費およそ45万円〜900万円以上です。それより小さくても、計測の問いに答える価値があれば検討します。"
           }
         },
         {
@@ -228,7 +228,7 @@
            role="slider" tabindex="0"
            aria-label="月間広告費。矢印キーで変更できます。"
            aria-valuemin="0" aria-valuemax="80000" aria-valuenow="24000"
-           aria-valuetext="月間$24,000：CV710件、実質CPA $45.29">
+           aria-valuetext="月間216万円：CV710件、実質CPA ¥4,169">
         <!-- baseline band: conversions that arrive with no spend -->
         <rect x="60" y="259.5" width="640" height="40.5" fill="rgba(107,124,147,0.16)"/>
         <line x1="60" y1="259.5" x2="700" y2="259.5" stroke="rgba(13,27,42,0.35)" stroke-width="1" stroke-dasharray="5 4"/>
@@ -238,11 +238,11 @@
         <line x1="60" y1="300" x2="700" y2="300" stroke="rgba(13,27,42,0.35)" stroke-width="1"/>
         <text class="mmm-curve-annot" x="60" y="44" fill="#6B7C93">CV数</text>
         <g fill="#6B7C93">
-          <text class="mmm-curve-axis" x="60" y="322">$0</text>
-          <text class="mmm-curve-axis" x="220" y="322" text-anchor="middle">$20k</text>
-          <text class="mmm-curve-axis" x="380" y="322" text-anchor="middle">$40k</text>
-          <text class="mmm-curve-axis" x="540" y="322" text-anchor="middle">$60k</text>
-          <text class="mmm-curve-axis" x="700" y="322" text-anchor="end">$80k</text>
+          <text class="mmm-curve-axis" x="60" y="322">0円</text>
+          <text class="mmm-curve-axis" x="220" y="322" text-anchor="middle">180万円</text>
+          <text class="mmm-curve-axis" x="380" y="322" text-anchor="middle">360万円</text>
+          <text class="mmm-curve-axis" x="540" y="322" text-anchor="middle">540万円</text>
+          <text class="mmm-curve-axis" x="700" y="322" text-anchor="end">720万円</text>
           <text class="mmm-curve-annot" x="60" y="360">月間広告費</text>
         </g>
 
@@ -260,7 +260,7 @@
       <div class="mmm-curve-readout">
         <div class="mmm-curve-stat spend">
           <p class="mmm-curve-stat-label">月間広告費</p>
-          <p class="mmm-curve-stat-value" id="mmm-stat-spend">$24,000</p>
+          <p class="mmm-curve-stat-value" id="mmm-stat-spend">216万円</p>
         </div>
         <div class="mmm-curve-stat">
           <p class="mmm-curve-stat-label">CV数</p>
@@ -268,15 +268,15 @@
         </div>
         <div class="mmm-curve-stat reported">
           <p class="mmm-curve-stat-label">管理画面のCPA</p>
-          <p class="mmm-curve-stat-value" id="mmm-stat-reported">$33.80</p>
+          <p class="mmm-curve-stat-value" id="mmm-stat-reported">¥3,094</p>
         </div>
         <div class="mmm-curve-stat truth">
           <p class="mmm-curve-stat-label">実質CPA</p>
-          <p class="mmm-curve-stat-value" id="mmm-stat-true">$45.29</p>
+          <p class="mmm-curve-stat-value" id="mmm-stat-true">¥4,169</p>
         </div>
       </div>
 
-      <p class="mmm-switchoff-caption" id="mmm-curve-caption">例：ベースラインありの需要曲線。だいたいのアカウントはこの形です（金額はNZドル）</p>
+      <p class="mmm-switchoff-caption" id="mmm-curve-caption">例：ベースラインありの需要曲線。だいたいのアカウントはこの形です（金額は円換算の目安）</p>
     </div>
   </div>
 
@@ -305,7 +305,7 @@
         <p>&mdash; 管理画面の見栄えより、シグナル効率を優先したキャンペーン設計</p>
       </div>
       <div class="mmm-who mt-md">
-        <p class="mmm-who-num">NZ$5k&ndash;$100k+</p>
+        <p class="mmm-who-num">45万&ndash;900万円+</p>
         <p class="mmm-who-label">月間の検索広告費</p>
         <p class="mmm-caption">こんなチームに：数字が良すぎて、逆にちょっと怪しいと思っている。</p>
       </div>
@@ -364,7 +364,7 @@
       </details>
       <details class="mmm-faq-item">
         <summary>どれくらいの予算規模から相談できますか？</summary>
-        <p class="mmm-body-text mmm-faq-answer">目安は月間広告費NZ$5,000〜NZ$100,000以上です。それより小さくても、計測の問いに答える価値があれば検討します。</p>
+        <p class="mmm-body-text mmm-faq-answer">目安は月間広告費およそ45万円〜900万円以上です。それより小さくても、計測の問いに答える価値があれば検討します。</p>
       </details>
       <details class="mmm-faq-item">
         <summary>成果が判断できるまで、どれくらいかかりますか？</summary>
@@ -439,11 +439,12 @@
   function toX(s) { return X0 + (s / MAX_SPEND) * (X1 - X0); }
   function toY(c) { return Y0 - (c / Y_MAX) * Y_SPAN; }
 
+  // The model runs in NZD; amounts are shown in yen at a rounded rate of 90 JPY per NZD.
+  var FX = 90;
   function money(v, cents) {
-    return '$' + v.toLocaleString('en-NZ', {
-      minimumFractionDigits: cents ? 2 : 0,
-      maximumFractionDigits: cents ? 2 : 0
-    });
+    var yen = v * FX;
+    if (cents) return '¥' + Math.round(yen).toLocaleString('ja-JP');
+    return Math.round(yen / 10000).toLocaleString('ja-JP') + '万円';
   }
 
   function render() {
