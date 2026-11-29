@@ -325,11 +325,19 @@ Bottom line (very small, --slate):
 
 ## Japanese site (/ja/)
 
-Every English page has a 1:1 Japanese mirror under /ja/ with the same filename (articles under /ja/two-cents/). When an English page or article is added or edited, update its Japanese counterpart, the hreflang links on both, and sitemap.xml. Japanese style is young, local and business casual (owner directive, Nov 2026): relaxed です・ます everywhere, including Two Cents articles (first person 私); do not address the reader as 貴社 or 御社 (use あなた/チーム or drop the subject); header nav stays in English (HOME, SERVICES, ABOUT, TWO CENTS, CONTACT); use practitioner shorthand (CV数, 管理画面のCPA, 実質CPA, 指名検索, 部分一致, インクリメンタリティ（増分効果）検証). Only the privacy page stays formal. Budgets on Japanese pages are shown as NZ$. The header language menu is a globe icon (details.mmm-lang) that opens a list of languages; each item links to the same page in that language. To add a language (e.g. Korean), add a list item to the menu on every page, a /ko/ mirror, and matching hreflang links. js/site.js closes the menu on outside click or Escape.
+Every English page has a 1:1 Japanese mirror under /ja/ with the same filename (articles under /ja/two-cents/). When an English page or article is added, or its content changes, update its Japanese counterpart, the hreflang links on both, and sitemap.xml (see "Syncing English edits to other languages" below for what counts as a content change). Japanese style is young, local and business casual (owner directive, Nov 2026): relaxed です・ます everywhere, including Two Cents articles (first person 私); do not address the reader as 貴社 or 御社 (use あなた/チーム or drop the subject); header nav stays in English (HOME, SERVICES, ABOUT, TWO CENTS, CONTACT); use practitioner shorthand (CV数, 管理画面のCPA, 実質CPA, 指名検索, 部分一致, インクリメンタリティ（増分効果）検証). Only the privacy page stays formal. Budgets on Japanese pages are shown in yen (see the currency rule under Positioning rules). The header language menu is a globe icon (details.mmm-lang) that opens a list of languages; each item links to the same page in that language. To add a language (e.g. Korean), add a list item to the menu on every page, a /ko/ mirror, and matching hreflang links. js/site.js closes the menu on outside click or Escape.
 
 ## Korean site (/ko/)
 
 Same rules as the Japanese site: a 1:1 mirror under /ko/ with the same filenames, hreflang en/ja/ko/x-default on every page, and a KR item in the globe language menu. Korean style is young, local and business casual (owner directive, Nov 2026): site pages use 해요체 (Toss-style), Two Cents articles use 한다체 with short sentences; do not write 귀사 (use 여러분 or name the thing directly); header nav stays in English; keep word-break: keep-all; use practitioner terms (검색광고, 매체 리포트 기준 CPA, 실질 CPA, 브랜드 키워드, 확장검색, 실적 최대화(P-MAX), 어트리뷰션, 게재 위치, 증분 효과(인크리멘탈리티) 측정, 소재). Only the privacy page stays formal (합니다체). Privacy page title is 개인정보처리방침. Meetings are in English and the contact page says so.
+
+## Syncing English edits to other languages (owner directive, Nov 2026)
+
+The Japanese, Korean and Chinese pages are written natively for each language, not translated line by line. Decide per edit:
+
+- Sync when the English content changes: services offered, prices, budgets or other numbers, positioning (for example which markets we focus on), claims about the team or founder, or a section, FAQ entry or paragraph added or removed. Rewrite the change natively in each language and check the result reads naturally.
+- Do not sync when the English edit only fixes English tone, grammar or wording (clipped sentences, unclear pronouns, passive voice, repeated words). The other languages were polished on their own terms, and re-translating them for an English style fix tends to introduce new problems.
+- If unsure whether an edit is content or style, list it for the owner and ask.
 
 ## Positioning rules (owner directives, Nov 2026)
 
