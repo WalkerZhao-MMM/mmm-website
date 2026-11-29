@@ -177,6 +177,7 @@ The Japanese, Korean and Chinese pages are written natively for each language, n
 - Positioning line: "Not Auckland's best. Not full-service." MMM are paid media specialists (planning, buying, measuring) and proud of the narrow focus. Do not use the trade term "media activation" in client-facing copy.
 - Built in New Zealand, fluent in Asia-Pacific, working with advertisers worldwide. Never name overseas clients or employers; that work is white-label.
 - Say "a small team of senior specialists". Do not name team members other than Walker for now.
+- Scope (owner directive, Nov 2026): MMM buys all digital media, including social (Meta, TikTok, LinkedIn and others). Paid search and programmatic are the strengths and the only channels the site highlights. Never say or imply that MMM does not run social or another digital channel; when asked, say yes and name search and programmatic as the specialism.
 - Do not add PDOOH, case studies or a For Agencies page to the site. Those stay in the pitch decks (employer sensitivity).
 - Client contact email on the site is enquiries@mindandmetricmedia.co.nz.
 - English home page order: Hero, The Question, The Problem, The False Fix, The Standard, How We Work, Start Here. Japanese and Korean pages sync after the English version is approved.
