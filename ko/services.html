@@ -105,7 +105,7 @@
           "name": "증분 효과(인크리멘탈리티) 측정이 뭔가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "광고가 없었다면 생기지 않았을 매출을 광고가 실제로 만들고 있는지 측정하는 방법이에요. 지역 단위 홀드아웃 테스트, 광고 일시 중지, 통제된 실험 등으로 광고에 노출된 경우와 아닌 경우의 결과를 비교해요. 매체가 주장하는 성과가 아니라, 광고 예산이 실제로 더해 주는 성과를 알 수 있어요."
+            "text": "광고가 없었다면 생기지 않았을 매출을 광고가 실제로 만들고 있는지 측정하는 방법이에요. 일부 지역만 광고를 끄고 비교하는 홀드아웃 테스트, 광고 일시 중지, 통제된 실험 등으로 광고에 노출된 경우와 아닌 경우의 결과를 비교해요. 매체가 주장하는 성과가 아니라, 광고 예산이 실제로 더해 주는 성과를 알 수 있어요."
           }
         },
         {
@@ -154,6 +154,22 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "모든 플랫폼이 자기 광고가 닿은 구매를 전부 자기 성과로 집계하기 때문이에요. 검색광고를 클릭하고, 소셜 광고를 보고, 디스플레이 광고로 리타게팅된 고객은 플랫폼마다 한 번씩 집계돼요. 다 더하면 성과가 부풀려지니까, 평가는 플랫폼 합계가 아니라 실제 매출을 기준으로 해야 해요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "프로그래매틱 광고가 뭔가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "디스플레이, 동영상 같은 온라인 광고 지면을 DSP(디맨드 사이드 플랫폼)라는 자동화된 플랫폼에서 노출 1회마다 실시간 입찰로 사는 광고예요. Mind & Metric Media는 여러 DSP에 걸쳐 바잉하고, 노출 수나 클릭 수가 아니라 실제로 더해진 매출로 프로그래매틱 광고를 평가해요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "CPA가 뭔가요? 매체가 보고하는 숫자는 왜 믿기 어렵나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CPA(고객 획득 비용)는 구매, 회원가입, 문의 같은 성과 1건을 얻는 데 든 광고비예요. 매체는 광고 없이도 샀을 고객까지 자기 성과로 세어서 CPA를 계산해요. 그래서 매체 리포트 기준 CPA는 새 고객 1명을 얻는 실제 비용보다 낮아 보이기 쉬워요."
           }
         },
         {
@@ -217,8 +233,8 @@
   <div class="mmm-switchoff-grid">
     <div class="mmm-card mmm-switchoff-text">
       <h2 class="mmm-switchoff-headline">광고, 한번 꺼 볼까요?<br>무슨 일이 생기는지.</h2>
-      <p class="mmm-body-text on-dark">모든 계정에는 광고가 있든 없든 생기는 수요가 있어요. 매체는 그 전환까지 세어서 합계를 '성과'라고 불러요.</p>
-      <p class="mmm-body-text on-dark mt-sm">매체 리포트 기준 CPA와, 그 기본 수요를 뺀 실질 CPA의 차이. 모든 건 거기서 시작해요.</p>
+      <p class="mmm-body-text on-dark">모든 계정에는 광고가 있든 없든 생기는 수요가 있어요. 매체는 그 전환(구매·문의 같은 성과)까지 세어서 합계를 '성과'라고 불러요.</p>
+      <p class="mmm-body-text on-dark mt-sm">매체 리포트 기준 CPA(성과 1건당 광고비)와, 그 기본 수요를 뺀 실질 CPA의 차이. 모든 건 거기서 시작해요.</p>
     </div>
     <div class="mmm-card-light mmm-switchoff-chart">
       <!-- Curve: conversions(spend) = 180 + 900 * (1 - e^(-spend/28000)), spend 0..80000.
@@ -276,7 +292,7 @@
         </div>
       </div>
 
-      <p class="mmm-switchoff-caption" id="mmm-curve-caption">예시: 기본 수요가 있는 수요 곡선. 대부분의 계정이 이런 모양이에요 (금액은 원화 환산 예시)</p>
+      <p class="mmm-switchoff-caption" id="mmm-curve-caption">예시: 광고 없이도 생기는 기본 수요(베이스라인)가 있는 수요 곡선. 대부분의 계정이 이런 모양이에요 (금액은 원화 환산 예시)</p>
     </div>
   </div>
 
@@ -285,7 +301,7 @@
   <div class="mmm-services-grid">
     <div class="mmm-card">
       <h2 class="mmm-card-title">검색광고 운영 대행</h2>
-      <p class="eyebrow">SEM &mdash; GOOGLE &amp; BING</p>
+      <p class="eyebrow">SEM(검색광고) &mdash; GOOGLE &amp; BING</p>
       <p style="font-family:var(--display);font-size:clamp(1.2rem,2vw,1.6rem);font-weight:500;color:var(--signal);margin:0.75rem 0 1rem;line-height:1.3;">Google과 Bing 검색광고를, 전략부터 실행까지.</p>
       <div class="mmm-mini-chart" role="img" aria-label="예시: 매체가 집계한 전환과 광고가 실제로 만든 증분 전환 비교">
         <div>
@@ -330,8 +346,8 @@
         </div>
       </div>
       <div class="mmm-bullet-list mt-md">
-        <p>&mdash; 풀퍼널 진단: 검색·프로그래매틱 광고 계정, 대행사, 매체</p>
-        <p>&mdash; 측정과 어트리뷰션: 실제로 측정되는 숫자와 리포트되는 숫자의 차이</p>
+        <p>&mdash; 검색·프로그래매틱 광고 계정을, 누가 운영하든 진단</p>
+        <p>&mdash; 측정과 어트리뷰션(어떤 광고의 성과로 볼지): 실제로 측정되는 숫자와 리포트되는 숫자의 차이</p>
         <p>&mdash; 캠페인, 키워드, 게재 위치 전반에서 새는 광고비</p>
       </div>
       <p class="mmm-caption mt-md">이런 팀에 맞아요: 인하우스나 다른 대행사로 광고를 운영 중이고, 다음 예산을 정하기 전에 외부 시각이 필요한 팀.</p>
@@ -356,7 +372,7 @@
     <div class="mmm-faq-list">
       <details class="mmm-faq-item">
         <summary>증분 효과(인크리멘탈리티) 측정이 뭔가요?</summary>
-        <p class="mmm-body-text mmm-faq-answer">광고가 없었다면 생기지 않았을 매출을 광고가 실제로 만들고 있는지 측정하는 방법이에요. 지역 단위 홀드아웃 테스트, 광고 일시 중지, 통제된 실험 등으로 광고에 노출된 경우와 아닌 경우의 결과를 비교해요. 매체가 주장하는 성과가 아니라, 광고 예산이 실제로 더해 주는 성과를 알 수 있어요.</p>
+        <p class="mmm-body-text mmm-faq-answer">광고가 없었다면 생기지 않았을 매출을 광고가 실제로 만들고 있는지 측정하는 방법이에요. 일부 지역만 광고를 끄고 비교하는 홀드아웃 테스트, 광고 일시 중지, 통제된 실험 등으로 광고에 노출된 경우와 아닌 경우의 결과를 비교해요. 매체가 주장하는 성과가 아니라, 광고 예산이 실제로 더해 주는 성과를 알 수 있어요.</p>
       </details>
       <details class="mmm-faq-item">
         <summary>독립 진단에서는 뭘 보나요?</summary>
@@ -381,6 +397,14 @@
       <details class="mmm-faq-item">
         <summary>플랫폼이 보고한 전환을 다 더하면 왜 실제 매출보다 많아지나요?</summary>
         <p class="mmm-body-text mmm-faq-answer">모든 플랫폼이 자기 광고가 닿은 구매를 전부 자기 성과로 집계하기 때문이에요. 검색광고를 클릭하고, 소셜 광고를 보고, 디스플레이 광고로 리타게팅된 고객은 플랫폼마다 한 번씩 집계돼요. 다 더하면 성과가 부풀려지니까, 평가는 플랫폼 합계가 아니라 실제 매출을 기준으로 해야 해요.</p>
+      </details>
+      <details class="mmm-faq-item">
+        <summary>프로그래매틱 광고가 뭔가요?</summary>
+        <p class="mmm-body-text mmm-faq-answer">디스플레이, 동영상 같은 온라인 광고 지면을 DSP(디맨드 사이드 플랫폼)라는 자동화된 플랫폼에서 노출 1회마다 실시간 입찰로 사는 광고예요. Mind &amp; Metric Media는 여러 DSP에 걸쳐 바잉하고, 노출 수나 클릭 수가 아니라 실제로 더해진 매출로 프로그래매틱 광고를 평가해요.</p>
+      </details>
+      <details class="mmm-faq-item">
+        <summary>CPA가 뭔가요? 매체가 보고하는 숫자는 왜 믿기 어렵나요?</summary>
+        <p class="mmm-body-text mmm-faq-answer">CPA(고객 획득 비용)는 구매, 회원가입, 문의 같은 성과 1건을 얻는 데 든 광고비예요. 매체는 광고 없이도 샀을 고객까지 자기 성과로 세어서 CPA를 계산해요. 그래서 매체 리포트 기준 CPA는 새 고객 1명을 얻는 실제 비용보다 낮아 보이기 쉬워요.</p>
       </details>
       <details class="mmm-faq-item">
         <summary>다른 대행사가 운영하는 계정도 진단할 수 있나요?</summary>

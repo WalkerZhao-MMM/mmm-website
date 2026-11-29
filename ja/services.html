@@ -105,7 +105,7 @@
           "name": "インクリメンタリティ検証って何ですか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "広告がなかったら起きなかった売上を、広告が本当に生んでいるかを測る方法です。地域ごとのホールドアウトテストや配信の一時停止、コントロールされた実験などで、広告に触れた場合と触れなかった場合を比べます。媒体が「うちの成果です」と言っている数字ではなく、広告費が実際に上乗せしている分がわかります。"
+            "text": "広告がなかったら起きなかった売上を、広告が本当に生んでいるかを測る方法です。一部の地域だけ広告を止めて比べるホールドアウトテストや配信の一時停止、コントロールされた実験などで、広告に触れた場合と触れなかった場合を比べます。媒体が「うちの成果です」と言っている数字ではなく、広告費が実際に上乗せしている分がわかります。"
           }
         },
         {
@@ -154,6 +154,22 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "どのプラットフォームも、自社の広告が接触した購入はすべて自分の成果として数えるからです。検索広告をクリックし、SNS広告を見て、ディスプレイ広告でリターゲティングされたお客さんは、各プラットフォームで1回ずつカウントされます。足し合わせると成果が過大になるので、評価はプラットフォームの合計ではなく、実際の売上を基準にすべきです。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "プログラマティック広告って何ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ディスプレイ広告や動画広告などのネット広告枠を、DSP（デマンドサイド・プラットフォーム）と呼ばれる自動化された仕組みで、表示1回ごとにリアルタイム入札して買い付ける広告です。Mind & Metric Mediaは複数のDSPを横断して買い付け、表示回数やクリック数ではなく、実際に上乗せされた売上で評価します。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "CPAって何ですか？管理画面の数字が当てにならないのはなぜですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CPA（顧客獲得単価）は、購入・会員登録・問い合わせなどの成果1件を得るのにかかった広告費です。媒体は、広告がなくても買っていたお客さんまで自分の成果として数えたうえでCPAを計算します。そのため管理画面のCPAは、新しいお客さんを1人獲得する本当のコストより低く見えがちです。"
           }
         },
         {
@@ -216,8 +232,8 @@
   <div class="mmm-switchoff-grid">
     <div class="mmm-card mmm-switchoff-text">
       <h2 class="mmm-switchoff-headline">広告、いったん止めてみませんか。<br>何が起きるか、見てみましょう。</h2>
-      <p class="mmm-body-text on-dark">どのアカウントにも、広告があってもなくても発生する需要があります。媒体はそのCVもカウントして、合計を「成果」と呼びます。</p>
-      <p class="mmm-body-text on-dark mt-sm">管理画面のCPAと、その分を除いた実質CPAの差。すべてはそこから始まります。</p>
+      <p class="mmm-body-text on-dark">どのアカウントにも、広告があってもなくても発生する需要があります。媒体はその成果（CV：購入や問い合わせ）もカウントして、合計を「成果」と呼びます。</p>
+      <p class="mmm-body-text on-dark mt-sm">管理画面のCPA（成果1件あたりの広告費）と、その分を除いた実質CPAの差。すべてはそこから始まります。</p>
     </div>
     <div class="mmm-card-light mmm-switchoff-chart">
       <!-- Curve: conversions(spend) = 180 + 900 * (1 - e^(-spend/28000)), spend 0..80000.
@@ -275,7 +291,7 @@
         </div>
       </div>
 
-      <p class="mmm-switchoff-caption" id="mmm-curve-caption">例：ベースラインありの需要曲線。だいたいのアカウントはこの形です（金額は円換算の目安）</p>
+      <p class="mmm-switchoff-caption" id="mmm-curve-caption">例：広告がなくても生まれる需要（ベースライン）を含めた需要曲線。だいたいのアカウントはこの形です（金額は円換算の目安）</p>
     </div>
   </div>
 
@@ -284,7 +300,7 @@
   <div class="mmm-services-grid">
     <div class="mmm-card">
       <h2 class="mmm-card-title">リスティング広告運用</h2>
-      <p class="eyebrow">SEM &mdash; GOOGLE &amp; BING</p>
+      <p class="eyebrow">SEM（検索広告） &mdash; GOOGLE &amp; BING</p>
       <p style="font-family:var(--display);font-size:clamp(1.2rem,2vw,1.6rem);font-weight:500;color:var(--signal);margin:0.75rem 0 1rem;line-height:1.3;">GoogleとBingの検索広告を、戦略から実行まで。</p>
       <div class="mmm-mini-chart" role="img" aria-label="例：媒体がカウントするCVと、広告が実際に生んだ増分の比較">
         <div>
@@ -329,8 +345,8 @@
         </div>
       </div>
       <div class="mmm-bullet-list mt-md">
-        <p>&mdash; フルファネルで診断：検索・プログラマティック広告のアカウント、代理店、媒体</p>
-        <p>&mdash; 計測とアトリビューション：実際に計測されている数字と、レポートされている数字のズレ</p>
+        <p>&mdash; 検索・プログラマティック広告のアカウントを、運用者を問わず診断</p>
+        <p>&mdash; 計測とアトリビューション（どの広告の成果とみなすか）：実際に計測されている数字と、レポートされている数字のズレ</p>
         <p>&mdash; キャンペーン、キーワード、配信面にまたがるムダな広告費</p>
       </div>
       <p class="mmm-caption mt-md">こんなチームに：インハウスや他の代理店で運用していて、次の予算を決める前に外の目を入れたい。</p>
@@ -355,7 +371,7 @@
     <div class="mmm-faq-list">
       <details class="mmm-faq-item">
         <summary>インクリメンタリティ検証って何ですか？</summary>
-        <p class="mmm-body-text mmm-faq-answer">広告がなかったら起きなかった売上を、広告が本当に生んでいるかを測る方法です。地域ごとのホールドアウトテストや配信の一時停止、コントロールされた実験などで、広告に触れた場合と触れなかった場合を比べます。媒体が「うちの成果です」と言っている数字ではなく、広告費が実際に上乗せしている分がわかります。</p>
+        <p class="mmm-body-text mmm-faq-answer">広告がなかったら起きなかった売上を、広告が本当に生んでいるかを測る方法です。一部の地域だけ広告を止めて比べるホールドアウトテストや配信の一時停止、コントロールされた実験などで、広告に触れた場合と触れなかった場合を比べます。媒体が「うちの成果です」と言っている数字ではなく、広告費が実際に上乗せしている分がわかります。</p>
       </details>
       <details class="mmm-faq-item">
         <summary>第三者診断では何を見ますか？</summary>
@@ -380,6 +396,14 @@
       <details class="mmm-faq-item">
         <summary>プラットフォームが報告するコンバージョンを足すと、実際の売上より多くなるのはなぜですか？</summary>
         <p class="mmm-body-text mmm-faq-answer">どのプラットフォームも、自社の広告が接触した購入はすべて自分の成果として数えるからです。検索広告をクリックし、SNS広告を見て、ディスプレイ広告でリターゲティングされたお客さんは、各プラットフォームで1回ずつカウントされます。足し合わせると成果が過大になるので、評価はプラットフォームの合計ではなく、実際の売上を基準にすべきです。</p>
+      </details>
+      <details class="mmm-faq-item">
+        <summary>プログラマティック広告って何ですか？</summary>
+        <p class="mmm-body-text mmm-faq-answer">ディスプレイ広告や動画広告などのネット広告枠を、DSP（デマンドサイド・プラットフォーム）と呼ばれる自動化された仕組みで、表示1回ごとにリアルタイム入札して買い付ける広告です。Mind &amp; Metric Mediaは複数のDSPを横断して買い付け、表示回数やクリック数ではなく、実際に上乗せされた売上で評価します。</p>
+      </details>
+      <details class="mmm-faq-item">
+        <summary>CPAって何ですか？管理画面の数字が当てにならないのはなぜですか？</summary>
+        <p class="mmm-body-text mmm-faq-answer">CPA（顧客獲得単価）は、購入・会員登録・問い合わせなどの成果1件を得るのにかかった広告費です。媒体は、広告がなくても買っていたお客さんまで自分の成果として数えたうえでCPAを計算します。そのため管理画面のCPAは、新しいお客さんを1人獲得する本当のコストより低く見えがちです。</p>
       </details>
       <details class="mmm-faq-item">
         <summary>ほかの代理店が運用しているアカウントも診断できますか？</summary>
