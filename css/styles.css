@@ -2018,3 +2018,5 @@ main .mmm-callout { gap: 24px; }
 @media (max-width: 768px) {
   main .mmm-cta-banner { gap: 0; }
 }
+
+.mmm-footer-tagline span { white-space: nowrap; }
