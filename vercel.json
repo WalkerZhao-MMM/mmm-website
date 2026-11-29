@@ -44,6 +44,21 @@
       "source": "/:lang(ja|ko)/two-cents/:slug([a-z0-9-]+)",
       "destination": "/:lang/two-cents/:slug.html",
       "permanent": true
+    },
+    {
+      "source": "/zh-hans/index.html",
+      "destination": "/zh-hans/",
+      "permanent": true
+    },
+    {
+      "source": "/zh-hant/index.html",
+      "destination": "/zh-hant/",
+      "permanent": true
+    },
+    {
+      "source": "/zh",
+      "destination": "/zh-hans/",
+      "permanent": false
     }
   ]
 }

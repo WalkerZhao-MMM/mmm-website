@@ -47,6 +47,13 @@ A full Korean translation of every page is available under /ko/, with the same c
 - [Two Cents](https://www.mindandmetricmedia.co.nz/ko/two-cents.html)
 - [문의하기](https://www.mindandmetricmedia.co.nz/ko/contact.html)
 
+## Chinese (中文)
+
+A Chinese landing page for Chinese-speaking and Asian brands advertising in New Zealand, Australia and Asia-Pacific. It covers paid search, programmatic, incrementality measurement and audits, and notes that the team can work in Chinese.
+
+- [简体中文](https://www.mindandmetricmedia.co.nz/zh-hans/)
+- [繁體中文](https://www.mindandmetricmedia.co.nz/zh-hant/)
+
 ## Contact
 
 - Email: enquiries@mindandmetricmedia.co.nz

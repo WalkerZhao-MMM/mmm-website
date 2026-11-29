@@ -348,3 +348,11 @@ Same rules as the Japanese site: a 1:1 mirror under /ko/ with the same filenames
 - Text styles: body text is one style everywhere (Space Grotesk 1.05rem, weight 400, line height 1.6; ink at 75% on light, signal at 75% on dark), including card text, bullet lists, page-hero subtitles and chart notes. Small text has two styles only: uppercase labels at 0.72rem (or the 0.75rem eyebrow) and captions at 0.85rem. No inline font sizes in HTML.
 - SEO meta: page titles at most 65 characters, meta descriptions 50 to 160 characters (Bing Webmaster Tools flags anything outside this). The header and footer logo marks keep alt="" because the wordmark text sits next to them.
 - Currency: the Japanese site shows yen and the Korean site shows won, at rounded planning rates of 90 JPY and 750 KRW per NZD (live rate 28 Nov 2026: 87 and 730). Budgets read "およそ" / "약". The GOOGL stat block stays in US dollars and says US$. The contact form option values stay in NZD so enquiries arrive in one currency.
+
+## Chinese landing pages (/zh-hans/, /zh-hant/)
+
+- One landing page each, not a mirror of the site, and not listed in the globe menu. It is for outreach, LinkedIn and Chinese search. The header has a 简 / 繁 / EN switch and the contact form sits on the page.
+- Audience: Chinese-speaking and Asian brands advertising in New Zealand, Australia and Asia-Pacific. Say 华人品牌 / 亚洲品牌, never 中国品牌.
+- Politically neutral wording: say 中文 / 可以用中文沟通, never 普通话 or 国语. Time zones name 中国大陆、台湾、香港和新加坡 together. Budgets are in US dollars with NZD in brackets.
+- Simplified uses mainland marketing terms (出海, 投放审计, 再营销, 程序化, 新西兰). Traditional is localised for Taiwan and Hong Kong, not converted: 拓展海外市場, 廣告帳戶健檢, 再行銷, 程式化, 品牌關鍵字, 紐西蘭, 數位, 行銷.
+- No Chinese name and no WeChat on the page. Same tone as the main site: direct, specific, no agency clichés.
