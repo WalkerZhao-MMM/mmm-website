@@ -165,7 +165,7 @@ Same rules as the Japanese site: a 1:1 mirror under /ko/ with the same filenames
 
 ## Syncing English edits to other languages (owner directive, Nov 2026)
 
-The Japanese, Korean and Chinese pages are written natively for each language, not translated line by line. Decide per edit:
+The Japanese, Korean and Chinese pages are written natively for each language, not translated line by line. Localise examples too (owner directive, Dec 2026): a market example on a Japanese or Korean page uses Japanese or Korean regions, holidays and currency, not Auckland or New Zealand ones. Decide per edit:
 
 - Sync when the English content changes: services offered, prices, budgets or other numbers, positioning (for example which markets we focus on), claims about the team or founder, or a section, FAQ entry or paragraph added or removed. Rewrite the change natively in each language and check the result reads naturally.
 - Do not sync when the English edit only fixes English tone, grammar or wording (clipped sentences, unclear pronouns, passive voice, repeated words). The other languages were polished on their own terms, and re-translating them for an English style fix tends to introduce new problems.

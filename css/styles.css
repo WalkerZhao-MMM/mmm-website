@@ -2046,3 +2046,11 @@ html[lang^="zh"] :is(.mmm-footer-nav-link, .mmm-button, .mmm-button-outline, .mm
 .mmm-zh-switch a { color: var(--ink-60); text-decoration: none; padding: 4px 7px; border-radius: var(--radius-sm); }
 .mmm-zh-switch a:hover { color: var(--ink); }
 .mmm-zh-switch a[aria-current="true"] { color: var(--ink); font-weight: 700; background: rgba(13, 27, 42, 0.06); }
+
+/* ---- Links inside article text: readable on light panels ---------- */
+.mmm-article-body a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--teal);
+  text-underline-offset: 3px;
+}
