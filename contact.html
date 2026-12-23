@@ -13,6 +13,22 @@
   gtag('config', 'G-V8TLPXZTB4');
   gtag('config', 'AW-18651377805');
 </script>
+<!-- OpenAI Pixel (ChatGPT ads) -->
+<script>
+  (function (w, d, s, u) {
+    if (w.oaiq) return;
+    var q = function () { q.q.push(arguments); };
+    q.q = [];
+    w.oaiq = q;
+    var js = d.createElement(s);
+    js.async = true;
+    js.src = u;
+    var f = d.getElementsByTagName(s)[0];
+    f.parentNode.insertBefore(js, f);
+  })(window, document, 'script', 'https://bzrcdn.openai.com/sdk/oaiq.min.js');
+
+  oaiq('init', { pixelId: '8zQzEwMhtzZ22PyukitKV4' });
+</script>
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="images/favicon-512.png">
 <link rel="apple-touch-icon" sizes="180x180" href="images/favicon-180.png">
@@ -228,6 +244,9 @@ document.getElementById('mmm-contact-form').addEventListener('submit', function 
         successEl.style.display = 'block';
         if (typeof gtag === 'function') {
           gtag('event', 'generate_lead', { method: 'contact_form' });
+        }
+        if (typeof oaiq === 'function') {
+          try { oaiq('measure', 'lead_created', { type: 'customer_action' }); } catch (err) {}
         }
       } else {
         throw new Error(result.message || 'Submission failed');
