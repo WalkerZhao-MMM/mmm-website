@@ -29,6 +29,20 @@
 
   oaiq('init', { pixelId: '8zQzEwMhtzZ22PyukitKV4' });
 </script>
+<!-- Meta Pixel (Facebook and Instagram ads) -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('set', 'autoConfig', false, '1515152367382548');
+  fbq('init', '1515152367382548');
+  fbq('track', 'PageView');
+</script>
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="/images/favicon-512.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon-180.png">
@@ -106,8 +120,9 @@
     <p class="mmm-body-text">문의 양식을 통해 이름, 이메일 주소, 문의 내용과 선택적으로 기재하신 정보를 받습니다. 이 정보는 답변을 드리기 위해 이용합니다. 마케팅 목록에 추가하거나 판매하지 않습니다.</p>
 
     <h2 class="mmm-h2-sm spaced">쿠키와 광고</h2>
-    <p class="mmm-body-text">사이트 이용 현황과 광고가 문의로 이어지는지 확인하기 위해 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google</a>과 <a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noopener">OpenAI</a>의 도구를 사용합니다. 이 도구들은 쿠키(브라우저에 저장되는 작은 파일)를 설정하며, 각 회사의 개인정보처리방침에 따라 데이터를 이용할 수 있습니다.</p>
-    <p class="mmm-body-text mt-md">문의 양식을 제출하시면 이름과 이메일 주소를 해시 처리(원래 정보를 알아볼 수 없는 문자열로 변환)한 값이 OpenAI로 전송될 수 있습니다. 문의 내용은 전송되지 않습니다. 원하지 않으시면 <a href="mailto:enquiries@mindandmetricmedia.co.nz">enquiries@mindandmetricmedia.co.nz</a>로 직접 이메일을 보내 주시기 바랍니다. 브라우저에서 쿠키를 차단해도 사이트를 이용할 수 있습니다.</p>
+    <p class="mmm-body-text">사이트 이용 현황과 광고가 문의로 이어지는지 확인하고, 사이트를 방문하신 분들께 저희 광고를 보여 드리기 위해 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google</a>, <a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noopener">OpenAI</a>, <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Meta</a>(Facebook, Instagram)의 도구를 사용합니다. 이 회사들은 쿠키(브라우저에 저장되는 작은 파일)와 유사한 기술로 이 사이트와 다른 사이트에서 정보를 수집하며, 각 회사의 개인정보처리방침에 따라 광고 측정과 타기팅에 이용할 수 있습니다.</p>
+    <p class="mmm-body-text mt-md">문의 양식을 제출하시면 이름과 이메일 주소를 해시 처리(원래 정보를 알아볼 수 없는 문자열로 변환)한 값이 OpenAI로 전송될 수 있습니다. 문의 내용은 전송되지 않습니다. 원하지 않으시면 <a href="mailto:enquiries@mindandmetricmedia.co.nz">enquiries@mindandmetricmedia.co.nz</a>로 직접 이메일을 보내 주시기 바랍니다.</p>
+    <p class="mmm-body-text mt-md">맞춤형 광고를 원하지 않으시면 <a href="https://www.aboutads.info/choices" target="_blank" rel="noopener">aboutads.info</a> 또는 <a href="https://www.youronlinechoices.eu/" target="_blank" rel="noopener">youronlinechoices.eu</a>에서 거부하거나, Facebook, Instagram, Google 계정의 광고 설정을 변경하실 수 있습니다. 브라우저에서 쿠키를 차단해도 사이트를 이용할 수 있습니다.</p>
 
     <h2 class="mmm-h2-sm spaced">기타 서비스</h2>
     <p class="mmm-body-text">문의 양식 전달에는 Web3Forms를, 글꼴 표시에는 Google Fonts를 사용합니다. 이 페이지에 언급된 회사들은 데이터를 뉴질랜드 외 지역에 보관할 수 있습니다.</p>

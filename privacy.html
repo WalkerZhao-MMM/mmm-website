@@ -29,6 +29,20 @@
 
   oaiq('init', { pixelId: '8zQzEwMhtzZ22PyukitKV4' });
 </script>
+<!-- Meta Pixel (Facebook and Instagram ads) -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('set', 'autoConfig', false, '1515152367382548');
+  fbq('init', '1515152367382548');
+  fbq('track', 'PageView');
+</script>
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="images/favicon-512.png">
 <link rel="apple-touch-icon" sizes="180x180" href="images/favicon-180.png">
@@ -96,8 +110,9 @@
     <p class="mmm-body-text">When you use the contact form, we receive your name, email address, message and any optional details you add. We use them to reply to you. We don't add you to marketing lists or sell your details.</p>
 
     <h2 class="mmm-h2-sm spaced">Cookies and ads</h2>
-    <p class="mmm-body-text">We use <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google</a> and <a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noopener">OpenAI</a> tools to see how the site is used and whether our ads lead to enquiries. They set cookies (small files your browser stores) and may use the data under their own privacy policies.</p>
-    <p class="mmm-body-text mt-md">If you send the contact form, OpenAI may receive a scrambled (hashed) version of your name and email address, but not your message. If you'd rather avoid this, email us at <a href="mailto:enquiries@mindandmetricmedia.co.nz">enquiries@mindandmetricmedia.co.nz</a> instead. You can also block cookies in your browser, and the site will still work.</p>
+    <p class="mmm-body-text">We use tools from <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google</a>, <a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noopener">OpenAI</a> and <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Meta</a> (Facebook and Instagram) to see how the site is used, check whether our ads lead to enquiries, and show our ads to people who have visited the site. These companies use cookies (small files your browser stores) and similar technology to collect information here and on other sites, and may use it to measure and target ads under their own privacy policies.</p>
+    <p class="mmm-body-text mt-md">If you send the contact form, OpenAI may receive a scrambled (hashed) version of your name and email address, but not your message. If you'd rather avoid this, email us at <a href="mailto:enquiries@mindandmetricmedia.co.nz">enquiries@mindandmetricmedia.co.nz</a> instead.</p>
+    <p class="mmm-body-text mt-md">To opt out of targeted ads, visit <a href="https://www.aboutads.info/choices" target="_blank" rel="noopener">aboutads.info</a> or <a href="https://www.youronlinechoices.eu/" target="_blank" rel="noopener">youronlinechoices.eu</a>, or change the ad settings in your Facebook, Instagram or Google account. You can also block cookies in your browser, and the site will still work.</p>
 
     <h2 class="mmm-h2-sm spaced">Other services</h2>
     <p class="mmm-body-text">Web3Forms delivers the contact form to our inbox, and Google Fonts supplies the fonts. The companies named on this page may store data outside New Zealand.</p>

@@ -29,6 +29,20 @@
 
   oaiq('init', { pixelId: '8zQzEwMhtzZ22PyukitKV4' });
 </script>
+<!-- Meta Pixel (Facebook and Instagram ads) -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('set', 'autoConfig', false, '1515152367382548');
+  fbq('init', '1515152367382548');
+  fbq('track', 'PageView');
+</script>
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="/images/favicon-512.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon-180.png">
@@ -106,8 +120,9 @@
     <p class="mmm-body-text">お問い合わせフォームでは、お名前、メールアドレス、お問い合わせ内容と、任意でご記入いただいた情報を受け取ります。これらはご返信のために利用します。営業メールの配信リストへの追加や、第三者への販売は行いません。</p>
 
     <h2 class="mmm-h2-sm spaced">Cookieと広告</h2>
-    <p class="mmm-body-text">サイトの利用状況と、広告がお問い合わせにつながっているかを確認するため、<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google</a>と<a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noopener">OpenAI</a>のツールを使用しています。これらのツールはCookie（ブラウザに保存される小さなファイル）を設定し、各社のプライバシーポリシーに沿ってデータを利用する場合があります。</p>
-    <p class="mmm-body-text mt-md">フォームを送信すると、お名前とメールアドレスをハッシュ化（元の情報がわからない文字列に変換）したものがOpenAIに送信される場合があります。お問い合わせ内容は送信されません。希望されない場合は、<a href="mailto:enquiries@mindandmetricmedia.co.nz">enquiries@mindandmetricmedia.co.nz</a> まで直接メールでご連絡ください。ブラウザでCookieをブロックしても、サイトはご利用いただけます。</p>
+    <p class="mmm-body-text">サイトの利用状況や、広告がお問い合わせにつながっているかを確認するため、またサイトを訪問された方に当社の広告を表示するため、<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google</a>、<a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noopener">OpenAI</a>、<a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Meta</a>（Facebook、Instagram）のツールを使用しています。各社はCookie（ブラウザに保存される小さなファイル）などの技術を使って当サイトや他のサイトで情報を収集し、各社のプライバシーポリシーに沿って広告の効果測定やターゲティングに利用する場合があります。</p>
+    <p class="mmm-body-text mt-md">フォームを送信すると、お名前とメールアドレスをハッシュ化（元の情報がわからない文字列に変換）したものがOpenAIに送信される場合があります。お問い合わせ内容は送信されません。希望されない場合は、<a href="mailto:enquiries@mindandmetricmedia.co.nz">enquiries@mindandmetricmedia.co.nz</a> まで直接メールでご連絡ください。</p>
+    <p class="mmm-body-text mt-md">ターゲティング広告を希望されない場合は、<a href="https://www.aboutads.info/choices" target="_blank" rel="noopener">aboutads.info</a> または <a href="https://www.youronlinechoices.eu/" target="_blank" rel="noopener">youronlinechoices.eu</a>、もしくはFacebook、Instagram、Googleアカウントの広告設定から停止できます。ブラウザでCookieをブロックしても、サイトはご利用いただけます。</p>
 
     <h2 class="mmm-h2-sm spaced">その他のサービス</h2>
     <p class="mmm-body-text">フォームの送信にはWeb3Forms、フォントの表示にはGoogle Fontsを使用しています。このページに記載した各社は、データをニュージーランド国外で保管する場合があります。</p>
