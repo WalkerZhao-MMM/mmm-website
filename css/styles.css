@@ -2054,3 +2054,13 @@ html[lang^="zh"] :is(.mmm-footer-nav-link, .mmm-button, .mmm-button-outline, .mm
   text-decoration-color: var(--teal);
   text-underline-offset: 3px;
 }
+
+/* ---- Page hero: two paragraphs side by side with a divider -------------- */
+.mmm-hero-split { display: grid; grid-template-columns: 1fr 1fr; margin-top: 32px; }
+.mmm-hero-split > div:first-child { padding-right: 40px; }
+.mmm-hero-split > div + div { padding-left: 40px; border-left: 2px solid rgba(13, 27, 42, 0.25); }
+@media (max-width: 768px) {
+  .mmm-hero-split { grid-template-columns: 1fr; margin-top: 24px; }
+  .mmm-hero-split > div:first-child { padding-right: 0; padding-bottom: 24px; }
+  .mmm-hero-split > div + div { padding-left: 0; padding-top: 24px; border-left: 0; border-top: 2px solid rgba(13, 27, 42, 0.25); }
+}
