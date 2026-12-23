@@ -114,7 +114,7 @@ Eyebrow numbering: 01 Home, 02 Services, 03 About, 04 Two Cents, 05 Contact.
 - **about.html.** Walker Zhao: a first-person career narrative (FMCG, then New Zealand from 2021: search, Mindshare / GroupM Nexus, Digital Performance Director at WPP Media Australia & New Zealand), the "Who's running your account?" reveal, areas of expertise (four tiles), method (three points, kept general so no client work is disclosed), and awards with context plus the photo grid. The About page is not a CV: no dated job-by-job timeline.
 - **two-cents.html and two-cents/.** Walker's articles, numbered NO. 001, NO. 002 and so on, each with a byline and date.
 - **contact.html.** "Start with a question", the free 30-minute intro call, "What happens next" (intro call, audit, written brief), and the enquiry form (name, email and message required; company, monthly spend and main market optional).
-- **privacy.html.** Formal tone in every language.
+- **privacy.html.** Formal tone in every language. Keep it short and plain (four sections: contact form, cookies and ads, other services, your rights), with no em dashes (owner directive, Dec 2026). Do not explain how each tool works. It must still say that OpenAI may receive a hashed name and email address from the contact form.
 
 ## Footer (all English pages)
 - Logo mark (images/logo-mark-gold.png, alt="") plus the wordmark.
