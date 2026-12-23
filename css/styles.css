@@ -2064,3 +2064,18 @@ html[lang^="zh"] :is(.mmm-footer-nav-link, .mmm-button, .mmm-button-outline, .mm
   .mmm-hero-split > div:first-child { padding-right: 0; padding-bottom: 24px; }
   .mmm-hero-split > div + div { padding-left: 0; padding-top: 24px; border-left: 0; border-top: 2px solid rgba(13, 27, 42, 0.25); }
 }
+
+/* ---- FAQ: title and question card on the left, questions on the right ---- */
+.mmm-faq-layout { display: grid; grid-template-columns: 1fr 1.7fr; gap: 64px; align-items: start; }
+.mmm-faq-side { position: sticky; top: 104px; }
+.mmm-faq-layout .mmm-h2 { margin: 0; }
+main .mmm-faq-layout .mmm-faq-list { margin-top: -10px; }
+.mmm-faq-card { margin-top: 32px; padding: 32px; }
+.mmm-faq-card .mmm-card-title { margin: 0; color: var(--signal); }
+main .mmm-faq-card .mmm-body-text { margin: 12px 0 24px; font-size: 1.05rem; font-weight: 400; }
+@media (max-width: 900px) {
+  .mmm-faq-layout { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
+  .mmm-faq-side { display: contents; }
+  main .mmm-faq-layout .mmm-faq-list { margin-top: 24px; }
+  .mmm-faq-card { order: 1; margin-top: 24px; padding: 28px 24px; }
+}
